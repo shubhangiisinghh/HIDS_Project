@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIDS Security Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 3px solid #e9ecef;
+        }
+        
+        .stat-box {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            min-width: 150px;
+        }
+        
+        .stat-box h3 {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .stat-box p {
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .alert-section {
+            margin-bottom: 30px;
+        }
+        
+        .alert-section h2 {
+            color: #2a5298;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+        
+        .alert-item {
+            background: #fff;
+            border-left: 4px solid #dc3545;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        
+        .alert-item:hover {
+            transform: translateX(5px);
+        }
+        
+        .alert-item.warning {
+            border-left-color: #ffc107;
+        }
+        
+        .alert-item.info {
+            border-left-color: #17a2b8;
+        }
+        
+        .alert-timestamp {
+            color: #6c757d;
+            font-size: 0.85em;
+            margin-bottom: 8px;
+        }
+        
+        .alert-category {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-bottom: 10px;
+        }
+        
+        .alert-message {
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .no-alerts {
+            text-align: center;
+            padding: 60px;
+            color: #6c757d;
+        }
+        
+        .no-alerts h3 {
+            color: #28a745;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #6c757d;
+            border-top: 2px solid #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ HIDS Security Report</h1>
+            <p>Generated on November 26, 2025 at 06:11 PM</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-box">
+                <h3>4</h3>
+                <p>Total Alerts</p>
+            </div>
+            <div class="stat-box">
+                <h3>1</h3>
+                <p>Categories</p>
+            </div>
+            <div class="stat-box">
+                <h3>5</h3>
+                <p>Monitored Files</p>
+            </div>
+        </div>
+        
+        <div class="content">
+
+            <div class="alert-section">
+                <h2>SSH Security (4 alerts)</h2>
+
+                <div class="alert-item">
+                    <div class="alert-timestamp">⏰ 2025-11-26T17:17:15.576540</div>
+                    <div class="alert-category">SSH Security</div>
+                    <div class="alert-message">🚨 BRUTE FORCE DETECTED: 139 failed attempts from ::1</div>
+                </div>
+
+                <div class="alert-item">
+                    <div class="alert-timestamp">⏰ 2025-11-26T17:17:15.576969</div>
+                    <div class="alert-category">SSH Security</div>
+                    <div class="alert-message">🚨 BRUTE FORCE DETECTED: 12 failed attempts from unknown</div>
+                </div>
+
+                <div class="alert-item">
+                    <div class="alert-timestamp">⏰ 2025-11-26T18:11:48.309468</div>
+                    <div class="alert-category">SSH Security</div>
+                    <div class="alert-message">🚨 BRUTE FORCE DETECTED: 147 failed attempts from ::1</div>
+                </div>
+
+                <div class="alert-item">
+                    <div class="alert-timestamp">⏰ 2025-11-26T18:11:48.309701</div>
+                    <div class="alert-category">SSH Security</div>
+                    <div class="alert-message">🚨 BRUTE FORCE DETECTED: 12 failed attempts from unknown</div>
+                </div>
+
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            <p>Host Intrusion Detection System (HIDS) v1.0</p>
+            <p>Developed for Academic Project | 2025</p>
+        </div>
+    </div>
+</body>
+</html>

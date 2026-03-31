@@ -1,0 +1,22 @@
+{
+    "/etc/passwd": {
+        "hash": "bfb339366689a2eec9b2f06d5ad8876c60f259059d6ae2e134f258512bb4054f",
+        "timestamp": "2025-11-26T17:17:12.874826"
+    },
+    "/etc/group": {
+        "hash": "62a8915d03a8cefe949a595d99768991f6d7348919ee95c3f25ac0a3b0e34d7e",
+        "timestamp": "2025-11-26T17:17:12.875798"
+    },
+    "/etc/shadow": {
+        "hash": "af2a951bdf061bed13e09be9f24454360cacba600590d8729b3868a63d1c9bd1",
+        "timestamp": "2025-11-26T17:17:12.875849"
+    },
+    "/etc/hosts": {
+        "hash": "6fd9c7bd387afb44604a06bf2e5791dfa9eb058653ddaa1f9accd2eb4a365055",
+        "timestamp": "2025-11-26T17:17:12.875892"
+    },
+    "/etc/ssh/sshd_config": {
+        "hash": "5587a5d84df29edd11ef15cb2a039899124c0728a1f0955cf5f4966329fd4d1a",
+        "timestamp": "2025-11-26T17:17:12.875937"
+    }
+}
